@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import { ScrollTrigger } from '@/lib/gsap'
 import { ThemeProvider }  from '@/context/ThemeContext'
 import { CustomCursor }   from '@/components/cursor/CustomCursor'
@@ -45,6 +46,9 @@ function AppContent() {
       
       {/* Floating AI Assistant */}
       <AIChat />
+      
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </>
   )
 }
