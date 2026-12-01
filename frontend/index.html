@@ -3,52 +3,54 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ══ Primary Meta ══ -->
     <title>Sahib Narula — AI Developer &amp; Automation Builder | Portfolio</title>
     <meta
       name="description"
-      content="Portfolio of Sahib Narula, an AI Developer and Automation Builder specializing in LLM applications, autonomous AI agents, LangChain, workflow automation, and full-stack engineering."
-    />
-    <meta
-      name="keywords"
-      content="Sahib Narula, AI Developer, Automation Builder, AI Engineer, LLM Applications, LangChain, Autonomous Agents, Workflow Automation, Python, TypeScript, React, Vite, FastAPI"
+      content="Sahib Narula is an AI Developer and Automation Builder specializing in LLM applications, autonomous AI agents, LangChain, workflow automation, and full-stack engineering. Available for projects."
     />
     <meta name="author" content="Sahib Narula" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+    <!-- ══ Canonical (single authoritative URL — no trailing slash variants) ══ -->
     <link rel="canonical" href="https://sahib-narula.vercel.app/" />
 
-    <!-- Theme Colors for Browsers -->
+    <!-- ══ Theme Colors ══ -->
     <meta name="theme-color" content="#030303" media="(prefers-color-scheme: dark)" />
     <meta name="theme-color" content="#f7f7f8" media="(prefers-color-scheme: light)" />
 
-    <!-- Favicon & Web App Manifest -->
+    <!-- ══ Favicon &amp; Manifest ══ -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/favicon.svg" />
     <link rel="manifest" href="/site.webmanifest" />
 
-    <!-- Open Graph / Facebook / LinkedIn -->
+    <!-- ══ Open Graph ══ -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Sahib Narula Portfolio" />
     <meta property="og:url" content="https://sahib-narula.vercel.app/" />
     <meta property="og:title" content="Sahib Narula — AI Developer &amp; Automation Builder" />
     <meta
       property="og:description"
-      content="Building intelligent systems, AI-powered products, and automation experiences."
+      content="Sahib Narula is an AI Developer and Automation Builder specializing in LLM applications, autonomous AI agents, and workflow automation."
     />
     <meta property="og:image" content="https://sahib-narula.vercel.app/assets/profile.jpg" />
     <meta property="og:image:alt" content="Sahib Narula — AI Developer &amp; Automation Builder" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="en_US" />
 
-    <!-- Twitter / X Cards -->
+    <!-- ══ Twitter / X Cards ══ -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Sahib Narula — AI Developer &amp; Automation Builder" />
     <meta
       name="twitter:description"
-      content="Building intelligent systems, AI-powered products, and automation experiences."
+      content="Sahib Narula is an AI Developer and Automation Builder specializing in LLM applications, autonomous AI agents, and workflow automation."
     />
     <meta name="twitter:image" content="https://sahib-narula.vercel.app/assets/profile.jpg" />
     <meta name="twitter:image:alt" content="Sahib Narula — AI Developer &amp; Automation Builder" />
 
-    <!-- Structured Data (Schema.org JSON-LD) -->
+    <!-- ══ Structured Data — JSON-LD ══ -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -58,9 +60,14 @@
             "@id": "https://sahib-narula.vercel.app/#person",
             "name": "Sahib Narula",
             "jobTitle": "AI Developer & Automation Builder",
-            "description": "Building intelligent systems, AI-powered products, and automation experiences.",
+            "description": "AI Developer and Automation Builder specializing in LLM applications, autonomous AI agents, LangChain, workflow automation, and full-stack engineering.",
             "url": "https://sahib-narula.vercel.app/",
-            "image": "https://sahib-narula.vercel.app/assets/profile.jpg",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://sahib-narula.vercel.app/assets/profile.jpg",
+              "width": 220,
+              "height": 220
+            },
             "email": "sahibnarulaofficial@gmail.com",
             "sameAs": [
               "https://github.com/Sahibnarulaofficial",
@@ -89,7 +96,7 @@
             "@id": "https://sahib-narula.vercel.app/#website",
             "url": "https://sahib-narula.vercel.app/",
             "name": "Sahib Narula — AI Developer & Automation Builder",
-            "description": "Portfolio of Sahib Narula — Building intelligent systems, AI-powered products, and automation experiences.",
+            "description": "Portfolio of Sahib Narula — AI Developer and Automation Builder.",
             "publisher": {
               "@id": "https://sahib-narula.vercel.app/#person"
             }
@@ -99,17 +106,106 @@
             "@id": "https://sahib-narula.vercel.app/#profilepage",
             "url": "https://sahib-narula.vercel.app/",
             "name": "Sahib Narula Portfolio",
+            "description": "Portfolio of Sahib Narula — AI Developer and Automation Builder.",
             "mainEntity": {
               "@id": "https://sahib-narula.vercel.app/#person"
+            },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://sahib-narula.vercel.app/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "About",
+                  "item": "https://sahib-narula.vercel.app/#about"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Projects",
+                  "item": "https://sahib-narula.vercel.app/#projects"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Experience",
+                  "item": "https://sahib-narula.vercel.app/#experience"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 5,
+                  "name": "Contact",
+                  "item": "https://sahib-narula.vercel.app/#contact"
+                }
+              ]
             }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://sahib-narula.vercel.app/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Who is Sahib Narula?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sahib Narula is an AI Developer and Automation Builder specializing in LLM applications, autonomous AI agents, LangChain, workflow automation, and full-stack engineering with Python, TypeScript, React, and FastAPI."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What does Sahib Narula build?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sahib Narula builds AI-powered products including intelligent chatbot platforms, agentic workflow optimizers, and full-stack web applications. Notable projects include APTLYST AI and REVIVEOPS AI."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What technologies does Sahib Narula use?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sahib Narula specializes in Python, TypeScript, React, FastAPI, Node.js, LangChain, LLM APIs, Go, Kubernetes, Prometheus, Docker, and Vercel deployments."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How can I hire or contact Sahib Narula?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can contact Sahib Narula via email at sahibnarulaofficial@gmail.com, through the contact form on the portfolio, or via LinkedIn at linkedin.com/in/sahib-narula-787088357."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is APTLYST AI?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "APTLYST AI is an AI-powered customer interaction SaaS platform built by Sahib Narula that enables businesses to deploy intelligent chatbots on their websites with multi-tenant organization management and streaming AI conversational runtime."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is REVIVEOPS AI?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "REVIVEOPS AI is an agentic workflow optimizer built by Sahib Narula that scans server infrastructure logs, anticipates hardware limits, and resolves bottlenecks using Go daemons, Prometheus metrics, and Kubernetes log parsing."
+                }
+              }
+            ]
           }
         ]
       }
     </script>
 
     <!--
-      Theme flash prevention — runs synchronously before any paint.
-      Reads saved preference, falls back to system preference, then dark.
+      Theme flash prevention — synchronous before any paint.
       Sets data-theme on <html> before React hydrates.
     -->
     <script>
@@ -129,43 +225,80 @@
       })()
     </script>
 
-    <!-- Google Fonts -->
+    <!-- ══ Google Fonts — preconnect first to unblock font fetch ══ -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!--
+      font-display=swap added to every family so text is immediately visible
+      with a system font while the custom font loads — eliminates FOIT / CLS.
+    -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;1,14..32,400&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
   </head>
   <body>
-    <!-- Fallback for non-JS crawlers and accessibility agents -->
+    <!-- Static HTML for crawlers & no-JS fallback (the React root replaces this on hydration) -->
     <noscript>
+      <nav aria-label="Site breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#projects">Projects</a></li>
+          <li><a href="/#experience">Experience</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ol>
+      </nav>
       <header>
         <h1>Sahib Narula — AI Developer &amp; Automation Builder</h1>
         <p>Building intelligent systems, AI-powered products, and automation experiences.</p>
       </header>
       <main>
-        <section>
-          <h2>Core Capabilities</h2>
-          <p>AI &amp; Automation: LLM Applications, AI Agents, LangChain, Workflow Automation.</p>
-          <p>Full-Stack Development: Python, TypeScript, JavaScript, React, Node.js, FastAPI.</p>
+        <section id="about">
+          <h2>About Sahib Narula</h2>
+          <p>I'm Sahib Narula — a systems engineer, AI builder, and software craftsman specializing in low-latency web applications, modular AI microservices, and reactive data pipelines.</p>
         </section>
-        <section>
-          <h2>Featured Systems</h2>
+        <section id="projects">
+          <h2>Featured Projects</h2>
           <article>
-            <h3>APTLYST AI — AI Meeting Copilot Platform</h3>
-            <p>Transforms raw spoken discussions into structured, action-oriented engineering specifications.</p>
+            <h3>APTLYST AI — AI Chatbot SaaS Platform</h3>
+            <p>AI-powered customer interaction platform for businesses to deploy intelligent chatbots. Multi-tenant management, streaming AI runtime, and secure authentication gateway.</p>
+            <ul>
+              <li>Multi-tenant organization management &amp; role-based access control</li>
+              <li>Embeddable website widget &amp; streaming AI conversational runtime</li>
+              <li>Secure authentication gateway with quota tracking &amp; analytics telemetry</li>
+            </ul>
           </article>
           <article>
             <h3>REVIVEOPS AI — Agentic Workflow Optimizer</h3>
-            <p>Actively scans server infrastructure logs, anticipates hardware limits, and resolves bottlenecks.</p>
+            <p>Actively scans server infrastructure logs, anticipates hardware limits, and resolves bottlenecks before they impact users.</p>
+            <ul>
+              <li>Structured log parsing adapters for Kubernetes system event files</li>
+              <li>Multi-threaded Go daemon agents reporting local CPU/Memory cycles</li>
+              <li>Prometheus metric collectors triggering Slack alerts on load anomalies</li>
+            </ul>
           </article>
         </section>
-        <section>
-          <h2>Connect</h2>
-          <p>Email: sahibnarulaofficial@gmail.com</p>
-          <p>LinkedIn: linkedin.com/in/sahib-narula-787088357</p>
-          <p>GitHub: github.com/Sahibnarulaofficial</p>
+        <section id="experience">
+          <h2>Professional Experience</h2>
+          <p>AI Developer with hands-on experience building production-grade LLM systems, autonomous agents, and full-stack applications.</p>
+        </section>
+        <section id="contact">
+          <h2>Contact Sahib Narula</h2>
+          <p>Email: <a href="mailto:sahibnarulaofficial@gmail.com">sahibnarulaofficial@gmail.com</a></p>
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/sahib-narula-787088357" rel="noopener noreferrer">linkedin.com/in/sahib-narula-787088357</a></p>
+          <p>GitHub: <a href="https://github.com/Sahibnarulaofficial" rel="noopener noreferrer">github.com/Sahibnarulaofficial</a></p>
+        </section>
+        <section id="faq">
+          <h2>Frequently Asked Questions</h2>
+          <dl>
+            <dt>Who is Sahib Narula?</dt>
+            <dd>Sahib Narula is an AI Developer and Automation Builder specializing in LLM applications, autonomous AI agents, LangChain, workflow automation, and full-stack engineering.</dd>
+            <dt>What does Sahib Narula build?</dt>
+            <dd>Sahib Narula builds AI-powered products including intelligent chatbot platforms, agentic workflow optimizers, and full-stack web applications.</dd>
+            <dt>How can I contact Sahib Narula?</dt>
+            <dd>Contact via email at sahibnarulaofficial@gmail.com or through LinkedIn at linkedin.com/in/sahib-narula-787088357.</dd>
+          </dl>
         </section>
       </main>
     </noscript>

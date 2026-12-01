@@ -1,6 +1,7 @@
-# Allow all search engine crawlers
 User-agent: *
 Allow: /
 
-# XML Sitemap
+User-agent: Googlebot
+Allow: /
+
 Sitemap: https://sahib-narula.vercel.app/sitemap.xml

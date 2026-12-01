@@ -10,6 +10,7 @@ import { Projects }       from '@/components/projects/Projects'
 import { Experience }     from '@/components/experience/Experience'
 import { Education }      from '@/components/education/Education'
 import { Contact }        from '@/components/contact/Contact'
+import { FAQ }            from '@/components/faq/FAQ'
 import { Footer }         from '@/components/footer/Footer'
 import { AIChat }         from '@/components/AIChat/AIChat'
 
@@ -39,6 +40,7 @@ function AppContent() {
         <Experience />
         <Education />
         <Contact />
+        <FAQ />
       </main>
 
       <Footer />

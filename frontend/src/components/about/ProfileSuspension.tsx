@@ -114,8 +114,9 @@ export function ProfileSuspension() {
           <img
             ref={imgRef}
             src="/assets/profile.jpg"
-            alt="Sahib Narula — AI Developer & Automation Builder"
-            loading="lazy"
+            alt="Sahib Narula, AI Developer and Automation Builder — profile photo"
+            loading="eager"
+            fetchPriority="high"
             decoding="async"
             width={220}
             height={220}

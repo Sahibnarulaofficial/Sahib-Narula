@@ -3,11 +3,11 @@ import { gsap } from '@/lib/gsap'
 import { ThemeToggle } from '@/components/theme/ThemeToggle'
 
 const NAV_LINKS = [
-  { label: 'HOME',       id: 'hero'       },
-  { label: 'ABOUT',      id: 'about'      },
-  { label: 'PROJECTS',   id: 'projects'   },
-  { label: 'EXPERIENCE', id: 'experience' },
-  { label: 'CONTACT',    id: 'contact'    },
+  { label: 'HOME',       id: 'hero',       href: '/'            },
+  { label: 'ABOUT',      id: 'about',      href: '/#about'      },
+  { label: 'PROJECTS',   id: 'projects',   href: '/#projects'   },
+  { label: 'EXPERIENCE', id: 'experience', href: '/#experience' },
+  { label: 'CONTACT',    id: 'contact',    href: '/#contact'    },
 ]
 
 export function Navigation() {
@@ -98,7 +98,7 @@ export function Navigation() {
       >
         {/* Logo */}
         <a
-          href="#hero"
+          href="/"
           onClick={(e) => { e.preventDefault(); scrollTo('hero') }}
           className="relative z-50 font-orbitron text-sm font-bold text-content-primary tracking-[0.2em] hover:text-accent transition-colors duration-300"
           aria-label="Sahib Narula — scroll to top"
@@ -112,7 +112,7 @@ export function Navigation() {
             {NAV_LINKS.map((link) => (
               <li key={link.id}>
                 <a
-                  href={`#${link.id}`}
+                  href={link.href}
                   onClick={(e) => { e.preventDefault(); scrollTo(link.id) }}
                   className="relative font-inter text-[11px] font-medium tracking-[0.2em] text-content-secondary hover:text-content-primary transition-colors duration-200 uppercase group"
                 >
@@ -177,7 +177,7 @@ export function Navigation() {
         {/* Top header inside menu with Close (X) button */}
         <div className="absolute top-0 left-0 right-0 flex items-center justify-between px-5 sm:px-8 md:px-12 py-4">
           <a
-            href="#hero"
+            href="/"
             onClick={(e) => { e.preventDefault(); scrollTo('hero') }}
             className="font-orbitron text-sm font-bold text-content-primary tracking-[0.2em] hover:text-accent transition-colors duration-300"
             aria-label="Sahib Narula — scroll to top"
@@ -205,7 +205,7 @@ export function Navigation() {
               className="w-full text-center"
             >
               <a
-                href={`#${link.id}`}
+                href={link.href}
                 onClick={(e) => { e.preventDefault(); scrollTo(link.id) }}
                 className="block py-3 px-8 font-orbitron text-[2rem] sm:text-5xl font-bold text-content-secondary hover:text-accent transition-colors duration-200 tracking-widest uppercase"
               >
